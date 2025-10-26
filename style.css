@@ -1,0 +1,287 @@
+/*---------------------- reset --------------- */
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  /* list-style: none; */
+  text-decoration: none;
+  box-sizing: border-box;
+}
+:root {
+  --rose-800: #7a284e;
+  --rose-50: #fff7fb;
+  --stone-900: #312e2c;
+  --stone-600: #5f564d;
+  --stone-150: #e3ddd7;
+  --stone-100: #f3e5d7;
+  --brown-800: #854632;
+  --white: #fff;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.4rem;
+  color: var(--color-text);
+}
+/* ------------------------------------- Fonts ------------------ */
+
+@font-face {
+  font-family: "Young-Serif-Regular";
+  font-style: normal;
+  src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Oufit-SemiBold";
+  font-weight: 600;
+  font-style: normal;
+  src: url("./assets/fonts/outfit/static/Outfit-SemiBold.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Oufit-Regular";
+  font-style: normal;
+  font-weight: 400;
+  src: url("./assets/fonts/outfit/static/Outfit-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Oufit-Bold";
+  font-weight: 700;
+  font-style: normal;
+  src: url("./assets/fonts/outfit/static/Outfit-Bold.ttf") format("truetype");
+}
+
+/* ------------------ main --------------- */
+
+.container {
+  padding: 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+
+/* ------- image ------- */
+
+.image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* -------------------  header ------------------- */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.header--title {
+  font-size: 3.6rem;
+  font-family: "Young-Serif-Regular";
+  color: var(--stone-900);
+}
+.header--text {
+  font-size: 1.6rem;
+  font-family: "Oufit-Regular";
+  color: var(--stone-600);
+}
+
+/* ------------- receipe preperation------------------ */
+
+.receipe--preperarion {
+  background-color: var(--rose-50);
+  font-family: "Oufit-SemiBold";
+  padding: 2.4rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.receipe--preperarion__title {
+  font-size: 2rem;
+  color: var(--rose-800);
+}
+
+.receipe--preperation__detail {
+  font-size: 1.6rem;
+  list-style-type: disc;
+  list-style-position: outside;
+  margin-left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  color: var(--stone-600);
+}
+.receipe--preperarion__text {
+  padding-left: 2rem;
+}
+
+.receipe--preperarion__text span {
+  font-family: "Oufit-Regular";
+}
+
+/* ------------------- Ingredients ------------------ */
+
+.receipe--ingredients {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  border-bottom: 1px solid var(--stone-150);
+  padding-bottom: 3.2rem;
+}
+
+.receipe--ingredients__title {
+  font-family: "Young-Serif-Regular";
+  font-size: 2.8rem;
+  color: var(--brown-800);
+}
+
+.receipe--ingredients__detail {
+  font-family: "Oufit-Regular";
+  list-style-type: disc;
+  list-style-position: outside;
+  margin-left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  color: var(--stone-600);
+}
+
+.receipe--ingredients__text {
+  padding-left: 2rem;
+  font-size: 1.6rem;
+}
+.receipe--ingredients__text::marker {
+  color: var(--brown-800);
+}
+
+/* -------------------------- Instructions -------------------------- */
+
+.receipe--Instructions {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  border-bottom: 1px solid var(--stone-150);
+  padding-bottom: 3.2rem;
+}
+
+.receipe--instruction__title {
+  font-size: 2.8rem;
+  font-family: "Young-Serif-Regular";
+  color: var(--brown-800);
+}
+
+.receipe--instruction__details {
+  margin-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.receipe--instruction__text {
+  color: var(--stone-600);
+  padding-left: 1rem;
+  font-size: 1.6rem;
+}
+
+.receipe--instruction__text__title {
+  font-family: "Oufit-SemiBold";
+  font-size: 1.6rem;
+  display: inline;
+}
+
+.receipe--instruction__text__paragraph {
+  font-family: "Oufit-Regular";
+  display: inline;
+  line-height: 2rem;
+}
+
+/* _____________ Nutrition ------------------------ */
+
+.receipe--nutrition {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.receipe--nutrition__title {
+  font-family: "Young-Serif-Regular";
+  font-size: 2.8rem;
+  color: var(--brown-800);
+}
+
+.receipe--nutrition__description {
+  font-size: 1.6rem;
+  font-family: "Oufit-Regular";
+  color: var(--stone-600);
+}
+
+.receipe--nutrition__text {
+  list-style: none;
+  font-size: 1.6rem;
+  font-family: "Oufit-Regular";
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  text-align: center;
+}
+
+.receipe--nutrition__text div {
+  border-bottom: 1px solid var(--stone-150);
+  padding: 2rem 0;
+}
+
+.regular {
+  font-family: "Oufit-Regular";
+}
+
+.bold {
+  font-family: "Oufit-SemiBold";
+}
+
+/* --------------------- 768px ---------------------- */
+
+@media screen and (min-width: 768px) {
+  .main--container {
+    background-color: var(--stone-100);
+    padding: 4.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .image--container {
+    background-color: #fff;
+    padding: 4rem 4rem 0rem 4rem;
+    border-top-left-radius: 2.4rem;
+    border-top-right-radius: 2.4rem;
+  }
+
+  .image--container img {
+    border-radius: 12px;
+  }
+
+  .container {
+    padding: 4rem;
+    background-color: #fff;
+    border-bottom-left-radius: 2.4rem;
+    border-bottom-right-radius: 2.4rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .container,
+  .image--container {
+    width: 736px;
+  }
+}
